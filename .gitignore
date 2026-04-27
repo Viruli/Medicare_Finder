@@ -31,7 +31,6 @@ uploads/
 /.nb-gradle/
 
 # VS Code
-.vscode/
 
 # OS
 .DS_Store
@@ -42,4 +41,5 @@ build/
 !**/src/test/**/build/
 
 # Environmental Variables
-.env
+config.bat
+node_modules
